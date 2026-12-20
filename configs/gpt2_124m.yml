@@ -1,0 +1,12 @@
+_base_: lm_base.yml
+
+model:
+  n_layers: 12
+  n_head: 12
+  n_embed: 768
+
+train:
+  name: gpt2_124m
+  max_steps: 1900          # ~1B tokens at 524,288 tokens per step
+  micro_batch: 4
+  accum_steps: 128         # 4 * 1024 * 128 = 524,288

@@ -1,0 +1,14 @@
+_base_: lm_base.yml
+
+model:
+  n_layers: 20
+  n_head: 16
+  n_embed: 1024
+
+train:
+  name: gpt2_300m
+  max_steps: 1900
+  micro_batch: 2           # start small, raise only if memory allows
+  accum_steps: 256         # 2 * 1024 * 256 = 524,288
+
+  

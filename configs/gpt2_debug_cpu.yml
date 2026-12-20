@@ -1,0 +1,21 @@
+_base_: lm_base.yml
+
+model:
+  n_layers: 2
+  n_head: 2
+  n_embed: 64
+  block_size: 64
+
+train:
+  name: gpt2_debug
+  device: cpu
+  amp: none
+  block_size: 64
+  max_steps: 50
+  warmup_steps: 5
+  micro_batch: 4
+  accum_steps: 1
+  eval_interval: 10
+  eval_iters: 2
+  log_interval: 5
+  save_interval: 25

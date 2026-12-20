@@ -1,0 +1,26 @@
+model:
+  block_size: 1024
+  vocab_size: 50257        # keep 50257 while comparing with HF gpt2
+  dropout: 0.0
+  bias: true
+
+train:
+  seed: 0
+  device: auto
+  warmup_steps: 100
+  max_lr: 6.0e-4           # write 6.0e-4, NOT 6e-4 (PyYAML reads 6e-4 as a string)
+  min_lr: 0.1
+  weight_decay: 0.1
+  betas: [0.9, 0.95]
+  grad_clip: 1.0
+  block_size: 1024
+  eval_interval: 250
+  eval_iters: 50
+  log_interval: 10
+  save_interval: 500
+  amp: bf16
+  compile: false
+
+data:
+  train_bin: data/processed/train.bin
+  val_bin: data/processed/val.bin
