@@ -1,0 +1,7 @@
+httpx
+pytest
+pyyaml
+tiktoken
+torch
+torchinfo
+transformers
