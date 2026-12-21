@@ -13,3 +13,4 @@ pyproject.toml
 uv.lock
 .python-version
 .vscode
+dataset
