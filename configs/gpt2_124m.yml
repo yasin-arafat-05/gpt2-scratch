@@ -10,3 +10,8 @@ train:
   max_steps: 1900          # ~1B tokens at 524,288 tokens per step
   micro_batch: 4
   accum_steps: 128         # 4 * 1024 * 128 = 524,288
+
+data:
+  train_bin: dataset/tiny_retry/train.bin
+  val_bin: dataset/tiny_retry/val.bin
+
