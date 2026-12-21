@@ -4,10 +4,10 @@ Train one GPT-2 run.
 usage:
 python train.py --config configs/gpt2_debug_cpu.yml --toy
 python train.py --config configs/gpt2_debug_cpu.yml --toy --epochs 2
-python train.py --config configs/gpt2_124m.yaml
-python train.py --config configs/gpt2_124m.yaml --epochs 0.5
-python train.py --config configs/gpt2_124m.yaml train.max_steps=500 train.micro_batch=2 seed=1
-python train.py --config configs/gpt2_124m.yaml --max_steps 500 --micro_batch 2 --accum_steps 256
+python train.py --config configs/gpt2_124m.yml
+python train.py --config configs/gpt2_124m.yml --epochs 0.5
+python train.py --config configs/gpt2_124m.yml train.max_steps=500 train.micro_batch=2 seed=1
+python train.py --config configs/gpt2_124m.yml --max_steps 500 --micro_batch 2 --accum_steps 256
 
 Re-running the same command resumes from runs/<name>_s<seed>/last.pt automatically.
 
